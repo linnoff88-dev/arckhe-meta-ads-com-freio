@@ -1,7 +1,7 @@
 # CLAUDE.md — meta-ads-com-freio
 
 - Kit + guia (PT/EN/ES): Claude cuidando de anúncios do Meta com freio — número de corte, juiz com regra fixa,
-  Meta × caixa, relatório diário. Repo público `inematds/meta-ads-com-freio`; autor `inematds <inematds@gmail.com>`.
+  Meta × caixa, relatório diário. Repo público `linnoff88-dev/meta-ads-com-freio`; autor `linnoff88-dev <linnoff88-dev@gmail.com>`.
 - Sem fonte de terceiros (nenhum link, autor, curso ou comunidade de origem) no README, guia, pedidos ou posts.
 - `ferramentas/freio.py` só biblioteca padrão e nunca fala com o Meta. Mudou regra/conta → `python3 -m unittest
   discover -s testes` e atualizar a tabela "As regras do juiz" no README (3 idiomas), `projeto-claude/INSTRUCOES.md`

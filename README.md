@@ -1,6 +1,6 @@
 # Meta Ads com freio
 
-[![Meta Ads com freio](guia/assets/banner.jpg)](https://inematds.github.io/meta-ads-com-freio/guia/)
+[![Meta Ads com freio](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,13 +15,13 @@ quer anunciar) no Meta. Precisa do Claude (o conector do Meta é oficial) e de u
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem comandos): **https://inematds.github.io/meta-ads-com-freio/guia/**
+Guia completo (landing + passo a passo, sem comandos): **https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/**
 
 ## Como começar (sem instalar nada à mão)
 
 Abra o Claude Code ou o Codex numa pasta sua e cole:
 
-> Leia o repositório https://github.com/inematds/meta-ads-com-freio (o README, a pasta `projeto-claude` e a pasta
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio (o README, a pasta `projeto-claude` e a pasta
 > `pedidos`). Depois me faça as perguntas do `projeto-claude/NEGOCIO.md` sobre o meu negócio, uma por vez, e calcule
 > comigo o meu número de corte com o `ferramentas/freio.py corte` (mostre a conta). Me diga, em linguagem simples,
 > quanto um cliente pode me custar, quanto eu decidi pagar e quais são as regras de pausar, vigiar e escalar. Não
@@ -75,7 +75,7 @@ Todas as regras ficam no `meu-numero.json` (chave `regras`) e podem ser ajustada
 ### Rodar com o exemplo
 
 ```bash
-git clone https://github.com/inematds/meta-ads-com-freio && cd meta-ads-com-freio
+git clone https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio && cd meta-ads-com-freio
 python3 ferramentas/freio.py corte --ticket 180 --custo-servir 81 --fatia 40 --vendas-dia 5 --saida exemplos/meu-numero.json
 python3 ferramentas/freio.py juiz exemplos/anuncios.csv --numero exemplos/meu-numero.json --hoje 2026-12-02
 python3 ferramentas/freio.py caixa exemplos/caixa.csv exemplos/anuncios.csv
@@ -146,24 +146,24 @@ abaixo de 100%), relatório idêntico em duas rodadas, aviso de fim de semana e 
 | 9 | Relatório diário agendado + diário de mudanças | `pedidos/09-piloto.md` + `freio.py relatorio/diario` | ⚙️ tarefa agendada → 🧠 você |
 | 10 | Plano de 30 dias: testar, aprender, escalar, não mexer por tédio | `pedidos/10-plano-30-dias.md` | 🧠 você |
 
-## Outros projetos grátis do INEMA sobre o Meta
+## Outros projetos grátis do ARCKHÉ AI sobre o Meta
 
 Este kit cuida do dinheiro do anúncio depois que ele existe: quanto gastar, o que pausar e o que escalar. Os outros cobrem o antes e o em volta. Uma ordem que funciona: entender o algoritmo, criar o anúncio, pôr o freio no gasto e manter o conteúdo saindo.
 
 | Projeto | O que é | Tipo | Use quando |
 |---|---|---|---|
-| [hack7meta](https://inematds.github.io/hack7meta/) | Como o algoritmo do Instagram e do Facebook escolhe o que mostrar, e como planejar e produzir conteúdo para ele. | Curso | Você quer alcance sem pagar anúncio. |
-| [viralads](https://inematds.github.io/viralads/) | Achar anúncios que já estão vendendo, entender por que funcionam e recriar o seu com IA. | Curso | Você não sabe o que anunciar nem com que ângulo. |
-| [curso-videos-ads](https://inematds.github.io/curso-videos-ads/) | Três trilhas de vídeo com IA: cena de cinema, anúncio no estilo de gente comum falando do produto e sistemas de produção de vídeo. | Curso | Você quer aprender a fazer o vídeo do anúncio. |
-| [anunciostop](https://inematds.github.io/anunciostop/guia/) | Quatro skills para o Claude Code: pesquisa o que funciona, escreve roteiros, confere o vídeo gerado e entrega a peça montada para o Meta. | Kit | Você quer o vídeo do anúncio pronto com IA, sem gastar crédito às cegas. |
-| [meta-ads-com-freio](https://inematds.github.io/meta-ads-com-freio/guia/) (este) | Número de corte, tudo criado pausado, juiz com regra fixa e conferência com o caixa. | Kit | O anúncio está no ar e você quer decidir com regra, sem gastar à toa. |
-| [carrossel-inema](https://inematds.github.io/carrossel-inema/guia/) | Skill do Claude Code que faz carrossel e stories para Instagram e Facebook, no tamanho certo e conferidos antes de postar. | Kit | Você posta conteúdo com frequência e não quer abrir programa de design. |
-| [timesmkt](https://github.com/inematds/timesmkt) | Cinco agentes de IA que pesquisam o mercado, escrevem, geram imagens e vídeos e preparam a campanha para as redes. | Sistema (código) | Você quer a campanha inteira produzida por agentes e sabe rodar um projeto Node. |
-| [redessociais](https://inematds.github.io/redessociais/) | Publica e agenda em 6 redes e junta mensagens e comentários numa caixa de entrada só. | Sistema (código) | O conteúdo já existe e falta publicar e responder sem abrir cada rede. |
-| [muse-wonder](https://inematds.github.io/muse-wonder/guia/) | O Muse Wonder, modelo de IA da própria Meta, comparado ao Claude e ao GPT em gráficos, com como usar e testar. | Guia | Você quer entender a IA que a Meta faz, não os anúncios. |
+| [hack7meta](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/hack7meta/) | Como o algoritmo do Instagram e do Facebook escolhe o que mostrar, e como planejar e produzir conteúdo para ele. | Curso | Você quer alcance sem pagar anúncio. |
+| [viralads](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/viralads/) | Achar anúncios que já estão vendendo, entender por que funcionam e recriar o seu com IA. | Curso | Você não sabe o que anunciar nem com que ângulo. |
+| [curso-videos-ads](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/curso-videos-ads/) | Três trilhas de vídeo com IA: cena de carckhe, anúncio no estilo de gente comum falando do produto e sistemas de produção de vídeo. | Curso | Você quer aprender a fazer o vídeo do anúncio. |
+| [anunciostop](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/) | Quatro skills para o Claude Code: pesquisa o que funciona, escreve roteiros, confere o vídeo gerado e entrega a peça montada para o Meta. | Kit | Você quer o vídeo do anúncio pronto com IA, sem gastar crédito às cegas. |
+| [meta-ads-com-freio](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/) (este) | Número de corte, tudo criado pausado, juiz com regra fixa e conferência com o caixa. | Kit | O anúncio está no ar e você quer decidir com regra, sem gastar à toa. |
+| [carrossel-arckhe](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/) | Skill do Claude Code que faz carrossel e stories para Instagram e Facebook, no tamanho certo e conferidos antes de postar. | Kit | Você posta conteúdo com frequência e não quer abrir programa de design. |
+| [timesmkt](https://github.com/linnoff88-dev/timesmkt) | Cinco agentes de IA que pesquisam o mercado, escrevem, geram imagens e vídeos e preparam a campanha para as redes. | Sistema (código) | Você quer a campanha inteira produzida por agentes e sabe rodar um projeto Node. |
+| [redessociais](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/redessociais/) | Publica e agenda em 6 redes e junta mensagens e comentários numa caixa de entrada só. | Sistema (código) | O conteúdo já existe e falta publicar e responder sem abrir cada rede. |
+| [muse-wonder](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/) | O Muse Wonder, modelo de IA da própria Meta, comparado ao Claude e ao GPT em gráficos, com como usar e testar. | Guia | Você quer entender a IA que a Meta faz, não os anúncios. |
 
 Curso = trilhas para aprender. Kit = arquivos prontos para usar com o Claude ou o Codex. Sistema = código para rodar no seu computador ou servidor. Guia = uma página para ler. Todos grátis e abertos.
 
 ## Licença
 
-MIT. Kit gratuito do [INEMA.CLUB](https://inema.club).
+MIT. Kit gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio).

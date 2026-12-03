@@ -4,38 +4,39 @@
 -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meta Ads with brakes: Claude runs your ads, you write the number first</title>
-<meta name="description" content="Free INEMA kit. Connect Claude to your Meta ads with brakes: a cut-off number before you spend, everything starts paused, a judge with fixed rules, and a check against your cash register.">
+<meta name="description" content="Free ARCKHÉ AI kit. Connect Claude to your Meta ads with brakes: a cut-off number before you spend, everything starts paused, a judge with fixed rules, and a check against your cash register.">
 <meta property="og:title" content="Meta Ads with brakes">
-<meta property="og:description" content="Claude runs your ads. You write the number first. Nothing spends without your yes. Free kit at inema.club, right on the web.">
-<meta property="og:image" content="https://inematds.github.io/meta-ads-com-freio/guia/assets/banner-en.jpg">
-<link rel="canonical" href="https://inematds.github.io/meta-ads-com-freio/guia/en/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/meta-ads-com-freio/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/meta-ads-com-freio/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/meta-ads-com-freio/guia/es/">
-<link rel="alternate" hreflang="x-default" href="https://inematds.github.io/meta-ads-com-freio/guia/">
+<meta property="og:description" content="Claude runs your ads. You write the number first. Nothing spends without your yes. Free kit at https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio, right on the web.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/assets/../capa/capa.png">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/es/">
+<link rel="alternate" hreflang="x-default" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -45,7 +46,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -57,7 +58,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -66,11 +67,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -163,7 +164,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -200,7 +201,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -282,12 +283,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -360,9 +361,9 @@
 <body>
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#jeitos">4 pieces</a><a href="#importantes">Key questions</a><a href="#comecar">In practice</a><a href="#video">Video</a><a href="#prova">Tested</a><a href="#outros">Other</a>
@@ -383,7 +384,7 @@
     </h1>
     <p class="lead">You pay for Facebook and Instagram ads every month and can't really tell which ones sell. Now AI can work inside the account too. You work out how much a customer can cost you and connect Claude to your ads with brakes: it reads, suggests, and creates everything paused. A judge with fixed rules says what to pause, watch or scale, and your cash register checks what really sold.</p>
   </div>
-  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Ads with brakes: Claude runs your Meta ads by a number you write first" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../assets/../capa/capa.png" alt="Ads with brakes: Claude runs your Meta ads by a number you write first" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copy the prompt and start
@@ -437,7 +438,7 @@
 
 <!-- ========== HOW IT WORKS ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="../assets/banner-grade-en.jpg" alt="The six parts of the kit: your cut-off number, brakes before going live, a judge with fixed rules, Meta vs. cash, daily report and 30-day plan" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="../assets/../capa/capa.png" alt="The six parts of the kit: your cut-off number, brakes before going live, a judge with fixed rules, Meta vs. cash, daily report and 30-day plan" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">How it works</p>
   <h2>How it works, in 5 steps</h2>
@@ -508,7 +509,7 @@
       <p>The ceiling is what a customer leaves with you minus what it costs to serve them. Paying the full ceiling means working for Meta for free, so you choose a part of it: your target. The rules come from the target: spent twice the target with no sale, pause.</p>
       <p class="analogia"><b>Like in everyday life:</b> before going to the market you decide how much you can pay for a pound of tomatoes. At the stand there's no debate: if it's over the price, you don't buy.</p>
       <ul class="chips"><li>ceiling = customer value − cost to serve</li><li>target = the part you decide to pay</li><li>minimum budget = target × sales per day</li></ul>
-      <p class="origem">In the kit: the calculator and the prompt <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/pedidos/00-numero.md" target="_blank" rel="noopener">00-numero</a>.</p>
+      <p class="origem">In the kit: the calculator and the prompt <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/pedidos/00-numero.md" target="_blank" rel="noopener">00-numero</a>.</p>
       </div>
     </article>
 
@@ -538,7 +539,7 @@
       <p>Brakes in four places: in Claude (every action asks permission, in manual mode), in Meta (everything starts paused and, if your account has it, a server rule blocks raising budget by more than 20%), in the budget (a daily and an account ceiling), and in how you work (pause, never delete; 72 hours hands off; a change log).</p>
       <p class="analogia"><b>Like in everyday life:</b> the new employee can set up the shop window, but you keep the key to the register, and the bank puts a limit on their card.</p>
       <ul class="chips"><li>everything starts paused</li><li>the AI doesn't delete campaigns</li><li>72 h hands off</li><li>spending ceiling</li></ul>
-      <p class="origem">In the kit: <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/pedidos/02-freios.md" target="_blank" rel="noopener">02-freios</a> and the checklist before going live.</p>
+      <p class="origem">In the kit: <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/pedidos/02-freios.md" target="_blank" rel="noopener">02-freios</a> and the checklist before going live.</p>
       </div>
     </article>
 
@@ -567,7 +568,7 @@
       <p>In the first 72 hours nothing changes: Meta is still learning who to show the ad to. After that: spent twice the target with no sale, pause. Sells, but too expensively with enough data, pause. Expensive with little data, watch. A winner only with 5 sales, cost within the target and more than 1% clicks; before that it's a candidate and gets no extra budget.</p>
       <p class="analogia"><b>Like in everyday life:</b> a soccer referee doesn't blow the whistle because the crowd yells; he follows the rule book, written before the game.</p>
       <ul class="chips"><li>72 sacred hours</li><li>scaling: +20% every 3 days</li><li>weekends: just take notes</li></ul>
-      <p class="origem">In the kit: the judge, the daily report and the prompt <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/pedidos/08-juiz.md" target="_blank" rel="noopener">08-juiz</a>.</p>
+      <p class="origem">In the kit: the judge, the daily report and the prompt <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/pedidos/08-juiz.md" target="_blank" rel="noopener">08-juiz</a>.</p>
       </div>
     </article>
 
@@ -596,7 +597,7 @@
       <p>Meta counts what it can credit to itself, and sometimes that's less or more than what came in. Every week the program matches each campaign's spend with the sales in your spreadsheet, using the tag that goes on the ad's link (the kit's prompt 04 builds that tag). Out comes the real cost per customer and how much of your sales Meta saw.</p>
       <p class="analogia"><b>Like in everyday life:</b> the salesperson says sales went well; you check the drawer at the end of the day before paying the bonus.</p>
       <ul class="chips"><li>if it's not in the spreadsheet, it didn't happen</li><li>once a week</li><li>no customer names or emails</li></ul>
-      <p class="origem">In the kit: the matching and the prompt <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/pedidos/07-medir.md" target="_blank" rel="noopener">07-medir</a>.</p>
+      <p class="origem">In the kit: the matching and the prompt <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/pedidos/07-medir.md" target="_blank" rel="noopener">07-medir</a>.</p>
       </div>
     </article>
   </div>
@@ -697,8 +698,8 @@
       <h3>Option 1 · Just in Claude, nothing to install</h3>
       <ol class="partes">
         <li><b>Turn on the connector.</b> In Claude (website or app): Customize → Connectors → + → Add custom connector. Name: Meta Ads. Address: <code style="word-break:break-all">https://mcp.facebook.com/ads</code>. Click Connect, sign in with your Facebook and allow only the ad account you'll use. It fits the free plan.</li>
-        <li><b>Create a project</b> ("My ads") and paste the text of the <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/projeto-claude/INSTRUCOES.md" target="_blank" rel="noopener">kit's instructions</a> into its instructions (the kit files are in Portuguese; Claude translates them for you).</li>
-        <li><b>Paste the ready-made prompts, in order</b>, starting with <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/pedidos/00-numero.md" target="_blank" rel="noopener">00, your number</a>. Claude asks the questions and shows the math in a table.</li>
+        <li><b>Create a project</b> ("My ads") and paste the text of the <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/projeto-claude/INSTRUCOES.md" target="_blank" rel="noopener">kit's instructions</a> into its instructions (the kit files are in Portuguese; Claude translates them for you).</li>
+        <li><b>Paste the ready-made prompts, in order</b>, starting with <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/pedidos/00-numero.md" target="_blank" rel="noopener">00, your number</a>. Claude asks the questions and shows the math in a table.</li>
       </ol>
     </div>
     <div class="bloco">
@@ -717,13 +718,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt">Read the repository https://github.com/inematds/meta-ads-com-freio (the README, the projeto-claude folder and the pedidos folder). The kit files are in Portuguese; talk to me in English. Then ask me the questions in projeto-claude/NEGOCIO.md about my business, one at a time, and work out my cut-off number with me using ferramentas/freio.py corte, showing the math. Tell me, in plain language, how much a customer can cost me, how much I decided to pay, and what the rules are for pausing, watching and scaling. Don't touch any ad and don't install anything before my yes. With my yes: fill in NEGOCIO.md and INSTRUCOES.md with my numbers, tell me how to create the project in Claude with them, and run the judge on the report I export from Ads Manager.</pre>
+<pre id="pedidoTxt">Read the repository https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio (the README, the projeto-claude folder and the pedidos folder). The kit files are in Portuguese; talk to me in English. Then ask me the questions in projeto-claude/NEGOCIO.md about my business, one at a time, and work out my cut-off number with me using ferramentas/freio.py corte, showing the math. Tell me, in plain language, how much a customer can cost me, how much I decided to pay, and what the rules are for pausing, watching and scaling. Don't touch any ad and don't install anything before my yes. With my yes: fill in NEGOCIO.md and INSTRUCOES.md with my numbers, tell me how to create the project in Claude with them, and run the judge on the report I export from Ads Manager.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Just want to understand?</h3><p class="mut">The four diagrams above are the whole explanation. The ready-made prompts, one per stage, are on <a href="https://github.com/inematds/meta-ads-com-freio/tree/main/pedidos" target="_blank" rel="noopener">GitHub</a>, ready to paste into Claude.</p></div>
-    <div class="bloco"><h3>Where do I download it?</h3><p class="mut">There's no installer: it's a folder with a small program (in Python, which your AI installs if it's missing). It's in the repository (the kit's public folder on GitHub) <a href="https://github.com/inematds/meta-ads-com-freio" target="_blank" rel="noopener">github.com/inematds/meta-ads-com-freio</a>.</p></div>
-    <div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands, the spreadsheet format, the rules in detail and the tests are in the <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Just want to understand?</h3><p class="mut">The four diagrams above are the whole explanation. The ready-made prompts, one per stage, are on <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/tree/main/pedidos" target="_blank" rel="noopener">GitHub</a>, ready to paste into Claude.</p></div>
+    <div class="bloco"><h3>Where do I download it?</h3><p class="mut">There's no installer: it's a folder with a small program (in Python, which your AI installs if it's missing). It's in the repository (the kit's public folder on GitHub) <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-meta-ads-com-freio</a>.</p></div>
+    <div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands, the spreadsheet format, the rules in detail and the tests are in the <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/README.en.md" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -745,7 +746,7 @@
     <div class="numero"><b>2 of 3</b><span>in the funnel example, 7,100 of 10,600 clicks never get to open the page: the program points to the page, not the ad.</span></div>
     <div class="numero"><b>0</b><span>calculations done in the AI's head: the program calculates, the AI explains.</span></div>
   </div>
-  <p class="sub">The example numbers come from made-up data, so you can see the report before using your own. The Meta connector was not tested on a real account in this kit; the repository says so. See the finished <a href="https://github.com/inematds/meta-ads-com-freio/blob/main/exemplos/relatorio-exemplo.md" target="_blank" rel="noopener">example report</a>.</p>
+  <p class="sub">The example numbers come from made-up data, so you can see the report before using your own. The Meta connector was not tested on a real account in this kit; the repository says so. See the finished <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio/blob/main/exemplos/relatorio-exemplo.md" target="_blank" rel="noopener">example report</a>.</p>
 </div></section>
 
 <!-- ========== FAQ ========== -->
@@ -765,21 +766,21 @@
 <!-- ========== OTHER PROJECTS ========== -->
 <section id="outros"><div class="wrap">
   <p class="kicker">Other projects</p>
-  <h2>More free INEMA projects about Meta</h2>
+  <h2>More free ARCKHÉ AI projects about Meta</h2>
   <p class="sub">This kit handles your ad money after the ad exists: how much to spend, what to pause, and what to scale. The others cover what comes before and around it. An order that works: understand the algorithm, create the ad, put the brake on spending, and keep your content going out.</p>
   <div class="tabela-wrap">
   <table class="tabela">
     <thead><tr><th>Project</th><th>What it is</th><th>Type</th><th>Use it when</th></tr></thead>
     <tbody>
-      <tr><th><a href="https://inematds.github.io/hack7meta/" target="_blank" rel="noopener">hack7meta</a> <span>(in Portuguese)</span></th><td>How the Instagram and Facebook algorithm chooses what to show, and how to plan and produce content for it.</td><td>Course</td><td>You want reach without paying for ads.</td></tr>
-      <tr><th><a href="https://inematds.github.io/viralads/en/" target="_blank" rel="noopener">viralads</a></th><td>Find ads that are already selling, understand why they work, and recreate your own with AI.</td><td>Course</td><td>You don't know what to advertise or from what angle.</td></tr>
-      <tr><th><a href="https://inematds.github.io/curso-videos-ads/en/" target="_blank" rel="noopener">curso-videos-ads</a></th><td>Three AI video tracks: cinematic scenes, ads in the style of regular people talking about the product, and video production systems.</td><td>Course</td><td>You want to learn how to make the ad video.</td></tr>
-      <tr><th><a href="https://inematds.github.io/anunciostop/guia/en/" target="_blank" rel="noopener">anunciostop</a></th><td>Four skills for Claude Code: research what works, write scripts, check the generated video, and deliver the finished piece for Meta.</td><td>Kit</td><td>You want the ad video ready with AI, without spending credits blindly.</td></tr>
-      <tr><th><a href="https://inematds.github.io/meta-ads-com-freio/guia/en/">meta-ads-com-freio</a> <span>(this one)</span></th><td>Cutoff number, everything created paused, a judge with fixed rules, and a check against the cash.</td><td>Kit</td><td>The ad is live and you want to decide with rules, without wasting money.</td></tr>
-      <tr><th><a href="https://inematds.github.io/carrossel-inema/guia/en/" target="_blank" rel="noopener">carrossel-inema</a></th><td>Claude Code skill that makes carousels and stories for Instagram and Facebook, in the right size and checked before posting.</td><td>Kit</td><td>You post content often and don't want to open a design program.</td></tr>
-      <tr><th><a href="https://github.com/inematds/timesmkt" target="_blank" rel="noopener">timesmkt</a> <span>(in Portuguese)</span></th><td>Five AI agents that research the market, write, generate images and videos, and prepare the campaign for social media.</td><td>System (code)</td><td>You want the whole campaign produced by agents and you know how to run a Node project.</td></tr>
-      <tr><th><a href="https://inematds.github.io/redessociais/" target="_blank" rel="noopener">redessociais</a> <span>(in Portuguese)</span></th><td>Publishes and schedules on 6 networks and gathers messages and comments into a single inbox.</td><td>System (code)</td><td>The content already exists and you need to publish and reply without opening each network.</td></tr>
-      <tr><th><a href="https://inematds.github.io/muse-wonder/guia/en/" target="_blank" rel="noopener">muse-wonder</a></th><td>Muse Wonder, Meta's own AI model, compared to Claude and GPT in charts, with how to use and test it.</td><td>Guide</td><td>You want to understand the AI Meta makes, not the ads.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/hack7meta/" target="_blank" rel="noopener">hack7meta</a> <span>(in Portuguese)</span></th><td>How the Instagram and Facebook algorithm chooses what to show, and how to plan and produce content for it.</td><td>Course</td><td>You want reach without paying for ads.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/viralads/en/" target="_blank" rel="noopener">viralads</a></th><td>Find ads that are already selling, understand why they work, and recreate your own with AI.</td><td>Course</td><td>You don't know what to advertise or from what angle.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/curso-videos-ads/en/" target="_blank" rel="noopener">curso-videos-ads</a></th><td>Three AI video tracks: carckhetic scenes, ads in the style of regular people talking about the product, and video production systems.</td><td>Course</td><td>You want to learn how to make the ad video.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/" target="_blank" rel="noopener">anunciostop</a></th><td>Four skills for Claude Code: research what works, write scripts, check the generated video, and deliver the finished piece for Meta.</td><td>Kit</td><td>You want the ad video ready with AI, without spending credits blindly.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/">meta-ads-com-freio</a> <span>(this one)</span></th><td>Cutoff number, everything created paused, a judge with fixed rules, and a check against the cash.</td><td>Kit</td><td>The ad is live and you want to decide with rules, without wasting money.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/" target="_blank" rel="noopener">carrossel-arckhe</a></th><td>Claude Code skill that makes carousels and stories for Instagram and Facebook, in the right size and checked before posting.</td><td>Kit</td><td>You post content often and don't want to open a design program.</td></tr>
+      <tr><th><a href="https://github.com/linnoff88-dev/timesmkt" target="_blank" rel="noopener">timesmkt</a> <span>(in Portuguese)</span></th><td>Five AI agents that research the market, write, generate images and videos, and prepare the campaign for social media.</td><td>System (code)</td><td>You want the whole campaign produced by agents and you know how to run a Node project.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/redessociais/" target="_blank" rel="noopener">redessociais</a> <span>(in Portuguese)</span></th><td>Publishes and schedules on 6 networks and gathers messages and comments into a single inbox.</td><td>System (code)</td><td>The content already exists and you need to publish and reply without opening each network.</td></tr>
+      <tr><th><a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/" target="_blank" rel="noopener">muse-wonder</a></th><td>Muse Wonder, Meta's own AI model, compared to Claude and GPT in charts, with how to use and test it.</td><td>Guide</td><td>You want to understand the AI Meta makes, not the ads.</td></tr>
     </tbody>
   </table>
   </div>
@@ -788,7 +789,7 @@
 
 <section class="fecho"><div class="wrap">
   <h2>And you: how much can a customer cost you before you lose money?</h2>
-  <p>Do the math with the kit and find other free kits at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the web.</p>
+  <p>Do the math with the kit and find other free kits at <a href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio</a>, right on the web.</p>
   <div class="cta"><a class="btn" href="#comecar">Go to the prompt</a></div>
 </div></section>
 
@@ -796,10 +797,10 @@
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Meta Ads with brakes · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="#outros">More INEMA projects about Meta</a>
-    <a href="https://github.com/inematds/meta-ads-com-freio" target="_blank" rel="noopener">GitHub</a>
+    <span>Meta Ads with brakes · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="#outros">More ARCKHÉ AI projects about Meta</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-meta-ads-com-freio" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
