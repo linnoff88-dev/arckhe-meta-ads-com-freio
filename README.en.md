@@ -1,6 +1,6 @@
 # Meta Ads with brakes
 
-[![Meta Ads with brakes](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/)
+[![Meta Ads with brakes](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/)](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -154,14 +154,14 @@ This kit handles your ad money after the ad exists: how much to spend, what to p
 
 | Project | What it is | Type | Use it when |
 |---|---|---|---|
-| [hack7meta](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/hack7meta/) (in Portuguese) | How the Instagram and Facebook algorithm chooses what to show, and how to plan and produce content for it. | Course | You want reach without paying for ads. |
-| [viralads](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/viralads/en/) | Find ads that are already selling, understand why they work, and recreate your own with AI. | Course | You don't know what to advertise or from what angle. |
-| [curso-videos-ads](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/curso-videos-ads/en/) | Three AI video tracks: carckhetic scenes, ads in the style of regular people talking about the product, and video production systems. | Course | You want to learn how to make the ad video. |
+| [hack7meta](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/) (in Portuguese) | How the Instagram and Facebook algorithm chooses what to show, and how to plan and produce content for it. | Course | You want reach without paying for ads. |
+| [viralads](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/) | Find ads that are already selling, understand why they work, and recreate your own with AI. | Course | You don't know what to advertise or from what angle. |
+| [curso-videos-ads](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/) | Three AI video tracks: carckhetic scenes, ads in the style of regular people talking about the product, and video production systems. | Course | You want to learn how to make the ad video. |
 | [anunciostop](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/) | Four skills for Claude Code: research what works, write scripts, check the generated video, and deliver the finished piece for Meta. | Kit | You want the ad video ready with AI, without spending credits blindly. |
 | [meta-ads-com-freio](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/) (this one) | Cutoff number, everything created paused, a judge with fixed rules, and a check against the cash. | Kit | The ad is live and you want to decide with rules, without wasting money. |
 | [carrossel-arckhe](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/) | Claude Code skill that makes carousels and stories for Instagram and Facebook, in the right size and checked before posting. | Kit | You post content often and don't want to open a design program. |
-| [timesmkt](https://github.com/linnoff88-dev/timesmkt) (in Portuguese) | Five AI agents that research the market, write, generate images and videos, and prepare the campaign for social media. | System (code) | You want the whole campaign produced by agents and you know how to run a Node project. |
-| [redessociais](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/redessociais/) (in Portuguese) | Publishes and schedules on 6 networks and gathers messages and comments into a single inbox. | System (code) | The content already exists and you need to publish and reply without opening each network. |
+| [timesmkt](https://github.com/linnoff88-dev/arckhe-timesmkt) (in Portuguese) | Five AI agents that research the market, write, generate images and videos, and prepare the campaign for social media. | System (code) | You want the whole campaign produced by agents and you know how to run a Node project. |
+| [redessociais](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/) (in Portuguese) | Publishes and schedules on 6 networks and gathers messages and comments into a single inbox. | System (code) | The content already exists and you need to publish and reply without opening each network. |
 | [muse-wonder](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/guia/en/) | Muse Wonder, Meta's own AI model, compared to Claude and GPT in charts, with how to use and test it. | Guide | You want to understand the AI Meta makes, not the ads. |
 
 Course = tracks for learning. Kit = ready-to-use files for Claude or Codex. System = code to run on your computer or server. Guide = a page to read. All free and open.
