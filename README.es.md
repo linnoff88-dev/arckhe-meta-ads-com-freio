@@ -167,4 +167,4 @@ Curso = rutas para aprender. Kit = archivos listos para usar con Claude o Codex.
 
 ## Licencia
 
-MIT. Kit gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio).
+MIT. Kit gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/).

@@ -168,4 +168,4 @@ Course = tracks for learning. Kit = ready-to-use files for Claude or Codex. Syst
 
 ## License
 
-MIT. Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio).
+MIT. Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-meta-ads-com-freio/).
